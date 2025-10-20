@@ -1,0 +1,52 @@
+{
+  "name": "@oarepo/vue-query-synchronizer",
+  "version": "3.0.2",
+  "private": false,
+  "license": "MIT",
+  "description": "Browser vue-router query synchronization library",
+  "main": "vue-query-synchronizer.esm.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oarepo/vue-query-synchronizer.git"
+  },
+  "keywords": [
+    "vuejs",
+    "ui",
+    "oarepo",
+    "invenio",
+    "components",
+    "vue-router",
+    "query parameters"
+  ],
+  "author": "Miroslav Simek <simeki@vscht.cz>",
+  "bugs": {
+    "url": "https://github.com/oarepo/vue-query-synchronizer/issues"
+  },
+  "homepage": "https://github.com/oarepo/vue-query-synchronizer#readme",
+  "types": "index.d.ts",
+  "eslintConfig": {
+    "root": true,
+    "env": {
+      "node": true
+    },
+    "extends": [
+      "plugin:vue/vue3-essential",
+      "eslint:recommended",
+      "@vue/typescript"
+    ],
+    "parserOptions": {
+      "parser": "@typescript-eslint/parser"
+    },
+    "rules": {}
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "peerDependencies": {
+    "core-js": "^3.6.5",
+    "vue": "^3.0.0",
+    "vue-router": "^4.0.0-0"
+  }
+}
